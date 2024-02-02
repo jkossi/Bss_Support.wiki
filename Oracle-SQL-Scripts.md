@@ -1,3 +1,4 @@
+## Updates Status of a Physical Resource
 ```sql
 -- Cases where sim number is spared in Physical resources but the requester is still complaining
 -- F means freed
