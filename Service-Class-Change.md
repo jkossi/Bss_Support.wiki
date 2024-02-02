@@ -1,4 +1,12 @@
 ### CONVERT NORMAL TO BROADBAND 
+1. Search for number in Product collection in DCLM
+2. On the return result, copy the _id of the parent product
+3. Get the first three id's of the child products from the productRelationship key and arrange them as shown below:
+   ```txt
+   e.g PR172828|PPR192922|PR172282|PR373739
+   parent Product ID|1st Child Product id|2nd Child Product id|3rd Child Product id
+   ```
+
 cd dm/data
  ----------FOR FTTX_BROADBAND-----------------
 check number on product table check on the PR id's of number (Main & Child) 
