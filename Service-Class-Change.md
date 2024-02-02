@@ -3,8 +3,12 @@
 2. On the return result, copy the _id of the parent product
 3. Get the first three id's of the child products from the productRelationship key and arrange them as shown below:
    ```txt
-   e.g PR172828|PPR192922|PR172282|PR373739
    parent Product ID|1st Child Product id|2nd Child Product id|3rd Child Product id
+   ```
+
+   ```txt
+    # It will look like this
+    PR172828|PPR192922|PR172282|PR373739
    ```
 
 cd dm/data
