@@ -6,6 +6,8 @@ select * from gsm_sims_master where sim_num_v in ('8923301004485771003')
 update gsm_sims_master set STATUS_V = 'F' where sim_num_v in ('8923301004506250193');
 ```
 
+
+## Uploading Serials to DRM
 ```sql
 -- For uploadsing Serials to DRM
 -- , STATUS_V, PIN1_NUM_N PIN1
