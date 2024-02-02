@@ -18,6 +18,7 @@ from gsm_sims_master where --(sim_num_v between    '8923301001010844776' and '89
 ('8923301001011543120');
 ```
 
+## Verify the MSISDN category of a number when sparing number to a category
 ```sql
 -- Verify the MSISDN category of a number when sparaing number to a category
 -- Waiting on George
@@ -25,6 +26,7 @@ select * from gsm_mobile_master where mobile_number_v in ('532739795');
 update gsm_mobile_master set CATEGORY_CODE_V ='NOSN' Where mobile_number_v in ('308041019','308040133','308040122');
 ```
 
+## Expanding Serials
 ```sql
 -- Expanding Serials
 select SIM_CATEGORY_CODE_V, IMSI_NUM_N IMSI, SIM_NUM_V ICCID, PUK1_NUM_V PUK1, KI_NUM_V KI, PIN2_NUM_N PIN2, PUK2_NUM_V PUK2, STATUS_V, PIN1_NUM_N PIN1
@@ -32,6 +34,7 @@ from gsm_sims_master
 where SIM_NUM_V in ('8923301001011543120');
 ```
 
+## Starter Pack Checks
 ```sql
 -- Starter pack checks
 -- R means Rejected
@@ -41,7 +44,7 @@ where mobile_number_v
 in ('597661842');
 ```
 
-
+## Confirm if number is in CBS (Oracle DB)
 ```sql
 -- GSM Service master check
 -- We use when a number is not showing on DCLM
@@ -50,6 +53,7 @@ from gsm_service_mast
 where Mobl_num_voice_v = '531003174';
 ```
 
+## Get Kit Number(KI) using IMSI 
 ```sql
 -- Use imsiNumber
 select SIM_CATEGORY_CODE_V, IMSI_NUM_N IMSI, SIM_NUM_V ICCID, PUK1_NUM_V PUK1, KI_NUM_V KI, PIN2_NUM_N PIN2, PUK2_NUM_V PUK2, STATUS_V, PIN1_NUM_N PIN1
@@ -59,6 +63,8 @@ IMSI_NUM_N in
 ('620010444496926');
 ```
 
+
+## Get Kit Number(KI) using Sim Number
 ```sql
 -- USe sim  number
 select SIM_CATEGORY_CODE_V, IMSI_NUM_N IMSI, SIM_NUM_V ICCID, PUK1_NUM_V PUK1, KI_NUM_V KI, PIN2_NUM_N PIN2, PUK2_NUM_V PUK2, STATUS_V, PIN1_NUM_N PIN1
@@ -68,18 +74,24 @@ SIM_NUM_V in
 ('8923301004468128692');
 ```
 
+
+## Verify Number in CBS (Oracle DB)
 ```sql
 -- Search for number in GSM service Mast
 select Mobl_num_voice_v, gsm_service_mast.* from gsm_service_mast where Mobl_num_voice_v = '530497714';
 ```
 
 
+
+## NIA Verification
 ```sql
 -- Verify NIA Identification
 select * from  ABL_TBL_GHA.nia_card_verify_dtls where MSISDN = '244511287';
 ```
 
 
+
+## Others
 ```sql
 update gsm_mobile_master
 set status_v = 'Q',category_code_v= 'NORP'
