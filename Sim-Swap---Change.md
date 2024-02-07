@@ -1,6 +1,6 @@
 ## When is a Sim Change Successful
 
-A Sim change is in a successful state if all the following are through:
+A Sim change is in a successful state if all the following are true:
 
 1. The current sim number in the last successful Sim Change request in DCLM matches with the IMSI in the technical services tab.
 2. The current sim number in the last successful Sim Change request in DCLM matches with the `simNumber` and `imsiNumber` in the `Product` collection of `dclm_prod_bss` database.
