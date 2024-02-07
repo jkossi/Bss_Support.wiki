@@ -284,12 +284,20 @@ Date : 22 Nov 2023 11:35
 
 1. Update old sim number resource status to Retired and operationState to Quarantine
 
-### Completing a Termination Request with Error Code ending in 400
+### Completing a Termination Request with Error Code ending in 400 for Prepaid Numbers
 
 1. Take the PO and verify in ve transaction logs, if it successful
 2. If successful, i.e. status is 200. Follow the steps 5 in this section: **400, 402, 403 Forbidden Sim Swap Error Resolution,** to complete the request in Kafka
 3. After completing Kafka, update the sim number of the affected number in DRM, search sim number using the value field in physical resources, update **resourceStatus** to `Retired` and **operationalState** to `Quarantine`, set endOperatingDate to the current date.
 4. update the number in DRM logical resources collection, update **resourceStatus** to `Retired` and **operationalState** to `Quarantine`, set endOperatingDate to the current date.
+
+
+## Completing a Suspension Request with Error Code ending in 400, 422 for Prepaid Numbers
+1. Take the PO and verify in ve transaction logs, if it successful
+2. If successful, i.e. status is 200. Follow the steps 5 in this section: **400, 402, 403 Forbidden Sim Swap Error Resolution,** to complete the request in Kafka
+3. Check that the status of all child products is suspended
+4. If all child products are `suspended`, we good to go
+5. If all child products are not `suspended`, still need to get more info on this from Solomon
 
 ### How to get the  Kit Number for 302 Sim Swap Error Code
 
