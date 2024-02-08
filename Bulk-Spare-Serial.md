@@ -40,6 +40,21 @@ STATUS_V = 'F'
 Where mobile_number_v in ('531100306');
 ```
 
+- **NB:** Also take note for postpaid numbers, the `mobile_type_v` value should be `P`, if it's set to `G`
+
+- Search for the number in DRM using the screenshot above to confirm the category
+- If the number is in right category in DRM, don't do anything
+- If the number is not in the right category in DRM, change the category using the Bulk Action feature in DRM
+ - You create a file with only the msisdn, name the header `value` and save file as `.csv`
+ - On the bulk action page, upload the file and click proceed
+ - On the next page, choose the existing category e.g. NORCC
+- and also choose the new category e.g. NORN and continue with the upload process
+
+- After uploading check the `status_v` column and `mobile_type_v` column is set to the right value. for postpaid mobile_type_v = P and others is G
+- Also check the resourceStatus and operationalState in logical resources is `Available` and `Functional` respectively.
+
+
+## Sparing Invalid Serials
 
 If Serial is invalid
 
@@ -58,7 +73,7 @@ if serials are present
 Upload the serials to DRM
 
 
-## For White Sim Upload
+## For White Sim Upload Sparing
 
 
 1. If you check the number in DRM and the `resourceStatus` is `Retired`, and `operationalState` is `Quarantine`, send the message below to the requester:
