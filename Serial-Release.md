@@ -13,3 +13,13 @@ from gsm_sims_master where --(sim_num_v between    '8923301001010844776' and '89
 if serials are present
 
 Upload the serials to DRM
+
+
+## For White Sim Upload
+
+
+1. If you check the number in DRM and the `resourceStatus` is `Retired`, and `operationalState` is `Quarantine`, send the message below to the requester:
+
+```txt
+Hi @Vincent Opata [ MTN Ghana ] - Number is in Quarantine status. To re-use please get approval from IT OPS team.
+``
