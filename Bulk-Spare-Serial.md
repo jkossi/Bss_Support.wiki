@@ -50,7 +50,7 @@ Where mobile_number_v in ('531100306');
  - On the next page, choose the existing category e.g. NORCC
 - and also choose the new category e.g. NORN and continue with the upload process
 
-- After uploading check the `status_v` column and `mobile_type_v` column is set to the right value. for postpaid mobile_type_v = P and others is G
+- After uploading check the `status_v` column and `mobile_type_v` column is set to the right value. for postpaid mobile_type_v = `P` and others is `G`
 - Also check the resourceStatus and operationalState in logical resources is `Available` and `Functional` respectively.
 
 
